@@ -1,0 +1,2 @@
+# Leave the database dump out of GitHub's language statistics
+smartdine_full_backup.sql linguist-generated
